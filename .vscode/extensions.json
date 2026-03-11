@@ -1,0 +1,33 @@
+{
+  "recommendations": [
+    // Productivity & debugging.
+    "aaron-bond.better-comments", // Improves code readability by color-coding comments.
+    "chakrounanas.turbo-console-log", // The best way to insert console.logs.
+    "wayou.vscode-todo-highlight", // Highlights TODO/FIXME in comments.
+    // Project standards & config.
+    "bradlc.vscode-tailwindcss", // Tailwind CSS v4 support.
+    "dbaeumer.vscode-eslint", // Linting.
+    "editorconfig.editorconfig", // Essential: Enforces rules from .editorconfig.
+    "esbenp.prettier-vscode", // Formatting.
+    "ms-vscode.vscode-typescript-next", // Latest TS features.
+    "rvest.vs-code-prettier-eslint", // Integrates Prettier and ESLint for seamless formatting.
+    // React & Next.js Ecosystem.
+    "dsznajder.es7-react-js-snippets", // React/Redux/TS snippets.
+    "meganrogge.template-string-converter", // Auto-converts quotes to backticks.
+    // Spell check.
+    "streetsidesoftware.code-spell-checker", // English spell checker.
+    "streetsidesoftware.code-spell-checker-polish", // Polish spell checker.
+    // UI helpers & tags.
+    "christian-kohler.npm-intellisense", // Autocompletes npm modules in imports.
+    "csstools.postcss", // Proper syntax highlighting for Tailwind/PostCSS directives.
+    "ecmel.vscode-html-css", // CSS class and ID IntelliSense for HTML/JSX.
+    "formulahendry.auto-close-tag", // Automatically closes HTML tags.
+    "formulahendry.auto-rename-tag", // Syncs HTML tag names.
+    "kamikillerto.vscode-colorize", // Shows colors for HEX/OKLCH/HSL.
+    // Version control.
+    "arturock.gitstash", // Advanced Git Stash management.
+    "donjayamanne.githistory", // View git log, file history, and compare branches/commits.
+    "eamodio.gitlens", // Supercharge Git capabilities and visualize code authorship.
+    "mhutchie.git-graph" // Beautiful Git visualization.
+  ]
+}

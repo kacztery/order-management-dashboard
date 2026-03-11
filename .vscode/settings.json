@@ -1,0 +1,39 @@
+{
+  // Formatting & Lin.
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit", // Automatically fixes linting errors on save.
+    "source.organizeImports": "never" // Lets Prettier handle the import structure.
+  },
+  "editor.defaultFormatter": "esbenp.prettier-vscode", // Everyone in the project should use the same formatter.
+  "editor.formatOnPaste": true, // Maintains style consistency during development.
+  "editor.formatOnSave": true, // Ensures code is clean before committing.
+  "eslint.validate": ["javascript", "typescript", "javascriptreact", "typescriptreact"], // Standardizes which files are linted.
+  // Language Specific Overrides.
+  "[javascript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[javascriptreact]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[scss]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[typescript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[typescriptreact]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  // Project Structure & Management.
+  "editor.detectIndentation": false, // Enforces project-defined indentation rules.
+  "explorer.fileNesting.enabled": true, // Keeps the project tree organized and readable.
+  "explorer.fileNesting.patterns": {
+    "*.cts": "${capture}.typegen.ts",
+    "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+    "*.jsx": "${capture}.js",
+    "*.mts": "${capture}.typegen.ts",
+    "*.ts": "${capture}.js, ${capture}.typegen.ts",
+    "*.tsx": "${capture}.ts, ${capture}.typegen.ts",
+    "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb",
+    "tsconfig.json": "tsconfig.*.json"
+  },
+  "javascript.updateImportsOnFileMove.enabled": "always", // Prevents broken imports in the repo.
+  "typescript.updateImportsOnFileMove.enabled": "always", // Prevents broken imports in the repo.
+  // Shared Tools Config.
+  "cSpell.language": "en,pl", // Ensures everyone uses the same dictionary for the project.
+  // Styling & Tailwind (Project-specific tools).
+  "css.validate": true, // Standard CSS validation.
+  "editor.linkedEditing": true, // Critical for keeping HTML tags synchronized.
+  "scss.validate": true, // Standard SCSS validation.
+  "tailwindCSS.emmetCompletions": true // Helps with Tailwind workflow.
+}

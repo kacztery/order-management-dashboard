@@ -1,0 +1,9 @@
+{
+  "dictionaries": ["css", "extensions and packages", "git", "node", "npm", "pl_pl", "softwareTerms", "typescript"],
+  "enableGlobDot": true,
+  "ignorePaths": [".git/**", ".next/**", "*.lock", "dist/**", "node_modules/**"],
+  "import": ["./cspell/cspell.extensions-and-packages.cspell-ext.json", "@cspell/dict-pl_pl/cspell-ext.json"],
+  "language": "en,pl",
+  "version": "0.2",
+  "words": ["Makefiles", "vercel"]
+}
